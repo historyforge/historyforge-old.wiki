@@ -1,4 +1,4 @@
-![](https://www.historyforge.net)
+
  
 
 # 1910 Census
