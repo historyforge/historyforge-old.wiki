@@ -1,9 +1,8 @@
 # 1910 Census
  
-Welcome to HistoryForge!
+## Welcome to HistoryForge!
 
 This is your guide to transcribing records from the 1910 Census for your community into the HistoryForge database.
-
  
 The 1910 census captured information for each individual including:
 
@@ -21,51 +20,38 @@ Veteran status—if they were a veteran of the Union or Confederate Army or Navy
 
 Whether they were blind, deaf or dumb.*
 
-
 *New for 1910
 
 **Questions about naturalization were only supposed to be asked of foreign-born males, but in some cases the enumerators asked women as well.  From 1907 to 1922, native-born women who married foreign-born men acquired the citizenship status of their husband (and lost their U.S. citizenship).  As a result, women who were native-born may have a naturalization status.   
 
-
 The following pages will provide instructions on everything from how to find your census sheet online, to how to enter, save and review records in HistoryForge.
 
-
-How to find your 1910 census sheet online:
+### How to find your 1910 census sheet online:
 Have your Enumeration District (ED), Ward, and Sheet Number ready.  If you have a printed copy of the census sheet, they are in the top right corner.
- 
 
 We recommend using Familysearch.org, a free genealogy website, to access your census sheet because it allows you to easily adjust the contrast and brightness of each census sheet so you can read the answers written in pencil as well as pen.
 
-•	Go to www.familysearch.org (create a free account if you don’t already have one).
-•         Log on to Familysearch.org.
-
-•         Select the Search tab, then chose Records on the drop down menu.
-	 
-
-•         On the bottom right of the screen enter Census, 1910 into the search field under Collection Title.
- 
-•         Select the option United States Census, 1910 from the drop down menu.
-
+1. Go to www.familysearch.org (create a free account if you don’t already have one).
+2. Log on to Familysearch.org.
+3. Select the Search tab, then chose Records on the drop down menu.	 
+4. On the bottom right of the screen enter Census, 1910 into the search field under Collection Title.
+5. Select the option United States Census, 1910 from the drop down menu.
 
 (The following directions are based on Ithaca, New York, but specific directions and screenshots can be substituted for any community.)
 
-•         Toward the bottom left of the screen select Browse through 2,162,782 images.
-		 
-•         Select New York from the list of states.
-			 
-•         Select Tompkins from the list of counties.
-			  
-•         Select the Ward # that corresponds to your Enumeration District (ED).
-	  
-•	Select the Enumeration District (ED) #.
+1. Toward the bottom left of the screen select Browse through 2,162,782 images.		 
+2. Select New York from the list of states.			 
+3. Select Tompkins from the list of counties.			  
+4. Select the Ward # that corresponds to your Enumeration District (ED).	  
+5. Select the Enumeration District (ED) #.
    
-
 This will bring you to the first sheet in the ED.  To get to your census sheet/side:
-•	Use the right arrow on the top left side of the screen to click forward until you see your sheet/side in the right hand corner of the image.  
-OR
-•	Use the image box on the top left side of the screen and enter a number that likely corresponds to your sheet number (or will at least get you closer).   Remember that census sheets have two sides, so if you are working on sheet 8B that usually corresponds with image 16.
 
- 
+Use the right arrow on the top left side of the screen to click forward until you see your sheet/side in the right hand corner of the image.  
+
+OR
+
+Use the image box on the top left side of the screen and enter a number that likely corresponds to your sheet number (or will at least get you closer).   Remember that census sheets have two sides, so if you are working on sheet 8B that usually corresponds with image 16.
 
 To adjust the image so you can read what’s written in pencil as well as pen:
 After the enumerator entered most of the records in pen, clerks used pencil to add or correct information.  Often important, this information needs to be captured as well but it can be hard to read.
