@@ -1,6 +1,3 @@
-
- 
-
 # 1910 Census
  
 Welcome to HistoryForge!
